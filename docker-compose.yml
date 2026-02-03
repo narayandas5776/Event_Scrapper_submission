@@ -1,0 +1,8 @@
+version: '3.8'
+services:
+  event-scraper:
+    build: .
+    volumes:
+      # This maps the Excel file inside the container to your folder
+      # So when the container writes data, it appears on your laptop!
+      - ./Events_Data.xlsx:/app/Events_Data.xlsx
